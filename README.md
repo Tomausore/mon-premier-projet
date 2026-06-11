@@ -9,6 +9,12 @@ Ce projet est un espace d'apprentissage pour découvrir Git, GitHub et les Pull 
 1. Cloner le dépôt
 2. Faire une modification
 3. Ouvrir une Pull Request
+4. Faire une revue de code
+5. Merger la Pull Request
+
+## Contribuer
+
+Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une Pull Request.
 
 ## Auteur
 
